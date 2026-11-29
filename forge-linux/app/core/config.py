@@ -7,7 +7,7 @@ from pathlib import Path
 
 APP_DIR = Path(__file__).resolve().parents[2]
 APP_NAME = "FORGE"
-VERSION = "0.2.0"
+VERSION = "1.0.0"
 
 
 def data_home() -> Path:

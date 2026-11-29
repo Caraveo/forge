@@ -1,4 +1,4 @@
-# FORGE v0.2.0 for Linux
+# FORGE v1.0.0 for Linux
 
 FORGE is a native Linux desktop app for making game assets. Generate reference art with FLUX.1-schnell, turn images into textured 3D models with TRELLIS, preview GLB files, rig meshes with UniRig, and package assets for Unity.
 
