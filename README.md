@@ -2,17 +2,25 @@
 
 FORGE is a native Linux desktop app for making game assets. Generate reference art with FLUX.1-schnell, turn images into textured 3D models with TRELLIS, preview GLB files, rig meshes with UniRig, and package assets for Unity.
 
-## Linux screenshots
+## 3D demos on Linux
 
-**Image generation**
+**Sci-fi ship**
+
+![A textured red-and-white spacecraft rendered from above in the FORGE 3D viewport](docs/screenshots/linux-3d-ship.webp)
+
+**Sea turtle**
+
+![A textured sea turtle rendered from the front in the FORGE 3D viewport](docs/screenshots/linux-3d-turtle.webp)
+
+The interactive viewport lets you orbit and zoom around the model. Use **Expand** for a larger preview, **Save** to export the GLB, or **Rig** to send a model to UniRig.
+
+## Image generation on Linux
+
 ![FORGE on Linux in dark mode, showing a generated low-poly apple and its image actions](docs/screenshots/linux-image-generation.png)
-
-**Interactive 3D preview**
-![FORGE on Linux in light mode, showing a textured banana model under studio lighting with zoom and export controls](docs/screenshots/linux-model-preview.png)
 
 ## Install on Linux
 
-You’ll need 64-bit x86 Linux, Python 3, an AMD GPU with a working ROCm and Vulkan setup, an internet connection for the first install, and disk space for the runtime and model weights. The screenshots above were captured on Ubuntu.
+You’ll need 64-bit x86 Linux, Python 3, an AMD GPU with a working ROCm and Vulkan setup, an internet connection for the first install, and disk space for the runtime and model weights.
 
 From the folder containing this README, run:
 
